@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e17">
+  <meta name="description" content="Karl D. Carpentero is an Information Technology student interested in programming, web development, and practical technology projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Karl D. Carpentero — IT Student &amp; Aspiring Developer">
+  <meta property="og:description" content="A personal portfolio of practical projects, IT skills, and education.">
+  <title>Karl D. Carpentero — IT Student &amp; Aspiring Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas class="weather-canvas" id="weatherCanvas" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="nav-logo" href="#home" aria-label="Karl D. Carpentero, home"><span class="logo-mark">K<span>.</span></span><span>Karl D. Carpentero</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Information technology student</p>
+          <h1 id="hero-title">Curious mind.<br><span>Practical builds.</span></h1>
+          <p class="hero-intro">I’m Karl, an aspiring developer learning by making useful things. I’m building a foundation in programming, web development, and hands-on IT support.</p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-quiet" href="mailto:carpenterocarl3@gmail.com">Get in touch</a>
+          </div>
+          <ul class="hero-skills" aria-label="Areas of interest">
+            <li>Python</li><li>Web development</li><li>Technical support</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-orbit" aria-hidden="true"></div>
+          <figure class="portrait-card">
+            <img src="K.png" alt="Portrait of Karl D. Carpentero" width="400" height="500" fetchpriority="high">
+            <figcaption><span class="portrait-status"><span></span>Always learning</span><span class="portrait-location">Tambulig, Philippines</span></figcaption>
+          </figure>
+          <div class="floating-note" aria-hidden="true"><span class="note-spark">✳</span><span>Learning<br>by building</span></div>
+          <div class="visual-index" aria-hidden="true">01 <span>/</span> 05</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span aria-hidden="true">↓</span> Scroll to explore</a>
+    </section>
+
+    <section class="section section-about reveal" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span>A little about me</p>
+          <h2 class="section-title" id="about-title">Learning the craft,<br><span>one project at a time.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Hi, I’m Karl D. Carpentero, a BSIT student at the University of Northwestern Mindanao in Labuyo, Tangub City. I enjoy learning, experimenting, and solving problems by building things people can actually use.</p>
+            <p>Training in programming, web development, computer servicing, networking, and cybersecurity has given me a practical start across different areas of IT. I’m continuing to grow those skills through hands-on work.</p>
+            <a class="text-link" href="#education">More about my education <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="about-facts">
+            <div><dt>Currently</dt><dd>BS Information Technology student</dd></div>
+            <div><dt>Interested in</dt><dd>Programming, web development, and technical support</dd></div>
+            <div><dt>My approach</dt><dd>Break a problem down, try an idea, and keep improving it.</dd></div>
+          </dl>
+        </div>
+        <div class="personal-data" aria-labelledby="personal-data-title">
+          <div class="personal-data-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Personal data</p>
+            <h3 id="personal-data-title">A few details</h3>
+          </div>
+          <dl class="personal-data-grid">
+            <div><dt>Nationality</dt><dd>Filipino</dd></div>
+            <div><dt>Gender</dt><dd>Male</dd></div>
+            <div><dt>Marital status</dt><dd>Single</dd></div>
+            <div><dt>Date of birth</dt><dd>May 1, 2007</dd></div>
+            <div><dt>Place of birth</dt><dd>Tangub City, Misamis Occidental</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-skills reveal" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span>What I’m learning</p><h2 class="section-title" id="skills-title">Skills &amp; foundations</h2></div>
+          <p class="heading-aside">A growing toolkit built through study, training, and practice.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><span class="skill-icon" aria-hidden="true">⌘</span><h3>Programming</h3><p>Python fundamentals</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><span class="skill-icon" aria-hidden="true">〈/〉</span><h3>Web development</h3><p>HTML fundamentals</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><span class="skill-icon" aria-hidden="true">◉</span><h3>IT foundations</h3><p>Technical support, computer servicing, networking, and cybersecurity basics</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><span class="skill-icon" aria-hidden="true">↗</span><h3>Working style</h3><p>Communication and step-by-step problem solving</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projects reveal" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span>Selected work</p><h2 class="section-title" id="projects-title">Projects in practice<span class="title-period">.</span></h2></div>
+          <p class="heading-aside">Small, hands-on projects that turn ideas into something you can try.</p>
+        </div>
+
+        <article class="project-card snake-project">
+          <div class="project-info">
+            <div class="project-kicker"><span>Featured project</span><span>01 / 02</span></div>
+            <h3>Snake<span class="title-period">.</span></h3>
+            <p class="project-description">A classic arcade game in a compact arena. Guide the snake to each apple, grow longer, and see how high you can score without hitting a wall or yourself.</p>
+            <ul class="tags" aria-label="Snake project features"><li>JavaScript</li><li>HTML &amp; CSS</li><li>Keyboard + touch</li></ul>
+            <div class="project-links"><a href="https://github.com/karlmodder/Karl_CV" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a></div>
+            <div class="game-howto"><span class="howto-icon" aria-hidden="true">↗</span><p>Use the <strong>arrow keys</strong> or <strong>W A S D</strong> to steer. On a phone, swipe or use the direction pad. Press <strong>Space</strong> to pause.</p></div>
+          </div>
+          <div class="snake-console" id="snakeGame">
+            <div class="game-toolbar"><span class="game-lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="game-label">SNAKE.EXE</span><span class="game-level">CLASSIC MODE</span></div>
+            <div class="game-topline"><p class="game-message" id="gameMessage">Ready when you are</p><div class="game-score"><span>SCORE</span><output id="scoreValue" aria-label="Current score">0</output></div></div>
+            <div class="snake-stage">
+              <div class="snake-board" id="snakeBoard" role="group" tabindex="0" aria-label="Snake game board. Press Start game to play; use arrow keys or W A S D to steer."></div>
+              <div class="game-overlay" id="gameOverlay"><span class="overlay-apple" aria-hidden="true"></span><p id="overlayTitle">Ready to play?</p><span id="overlayCopy">Collect apples. Avoid the walls.</span></div>
+            </div>
+            <p class="sr-only" id="gameStatus" role="status" aria-live="polite" aria-atomic="true">Snake game is ready.</p>
+            <div class="game-controls-row">
+              <div class="game-actions"><button class="game-button game-button-primary" type="button" id="startGame">Start game <span aria-hidden="true">→</span></button><button class="game-icon-button" type="button" id="pauseGame" aria-label="Pause game" title="Pause game" disabled><span aria-hidden="true">Ⅱ</span></button><button class="game-icon-button" type="button" id="restartGame" aria-label="Restart game" title="Restart game"><span aria-hidden="true">↻</span></button></div>
+              <div class="dpad" role="group" aria-label="Snake direction controls">
+                <button type="button" data-direction="up" aria-label="Move up">↑</button>
+                <button type="button" data-direction="left" aria-label="Move left">←</button>
+                <button type="button" data-direction="down" aria-label="Move down">↓</button>
+                <button type="button" data-direction="right" aria-label="Move right">→</button>
+              </div>
+            </div>
+            <div class="game-footer"><span>BEST <strong id="bestScore">0</strong></span><span>FILL THE BOARD TO WIN</span></div>
+          </div>
+        </article>
+
+        <article class="project-card calculator-project">
+          <div class="calculator-preview" id="calc" role="group" aria-label="Calculator demo" tabindex="0">
+            <div class="calc-top"><span>CALC / 01</span><span aria-hidden="true">⌗</span></div>
+            <p class="calc-history" aria-hidden="true"></p>
+            <output class="calc-display" aria-live="polite">0</output>
+            <div class="calc-keys">
+              <button type="button" class="key key-function" data-key="C" aria-label="Clear">C</button><button type="button" class="key key-function" data-key="back" aria-label="Backspace">⌫</button><button type="button" class="key key-operator" data-key="/" aria-label="Divide">÷</button><button type="button" class="key key-operator" data-key="*" aria-label="Multiply">×</button>
+              <button type="button" class="key" data-key="7">7</button><button type="button" class="key" data-key="8">8</button><button type="button" class="key" data-key="9">9</button><button type="button" class="key key-operator" data-key="-" aria-label="Subtract">−</button>
+              <button type="button" class="key" data-key="4">4</button><button type="button" class="key" data-key="5">5</button><button type="button" class="key" data-key="6">6</button><button type="button" class="key key-operator" data-key="+" aria-label="Add">+</button>
+              <button type="button" class="key" data-key="1">1</button><button type="button" class="key" data-key="2">2</button><button type="button" class="key" data-key="3">3</button><button type="button" class="key key-equals" data-key="=" aria-label="Equals">=</button>
+              <button type="button" class="key key-zero" data-key="0">0</button><button type="button" class="key" data-key="." aria-label="Decimal point">.</button>
+            </div>
+          </div>
+          <div class="calculator-info"><div class="project-kicker"><span>Interactive project</span><span>02 / 02</span></div><h3>Everyday calculator<span class="title-period">.</span></h3><p class="project-description">A compact calculator for everyday arithmetic. Try it with the buttons or your keyboard.</p><ul class="tags" aria-label="Calculator project features"><li>JavaScript</li><li>Arithmetic</li><li>Keyboard ready</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-education reveal" id="education" aria-labelledby="education-title">
+      <div class="container education-layout">
+        <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span>My background</p><h2 class="section-title" id="education-title">Education &amp;<br><span>training.</span></h2><p class="education-intro">A growing foundation in information technology, supported by practical learning along the way.</p></div>
+        <ol class="timeline">
+          <li><p class="timeline-date">2025 — 2029</p><h3>Bachelor of Science in Information Technology</h3><p class="timeline-place">University of Northwestern Mindanao <span>·</span> Labuyo, Tangub City</p></li>
+          <li><p class="timeline-date">2019 — 2025</p><h3>Junior &amp; Senior High School</h3><p class="timeline-place">Tambulig National High School <span>·</span> Junior High 2019–2023; Senior High 2023–2025</p></li>
+          <li><p class="timeline-date">2013 — 2019</p><h3>Elementary</h3><p class="timeline-place">Fabian Elementary School</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact-section reveal" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-card">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Have an opportunity?</p>
+        <h2 id="contact-title">Let’s make<br><span>something useful.</span></h2>
+        <p>I’m happy to hear about internships, collaborations, or feedback on my projects.</p>
+        <dl class="contact-details">
+          <div><dt>Address</dt><dd>Purok 1, Barangay Balucot, Tambulig, Zamboanga del Sur</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+639162307181">09162307181</a></dd></div>
+        </dl>
+        <div class="button-row"><a class="btn btn-light" href="mailto:carpenterocarl3@gmail.com">carpenterocarl3@gmail.com <span aria-hidden="true">↗</span></a><a class="contact-github" href="https://github.com/karlmodder" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a></div>
+        <span class="contact-orbit orbit-one" aria-hidden="true"></span><span class="contact-orbit orbit-two" aria-hidden="true"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#home">Karl D. Carpentero <span>© <span id="year">2026</span></span></a><p>Designed and built with care.</p><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
